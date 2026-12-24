@@ -199,6 +199,7 @@
     position:fixed; inset:auto 18px 18px auto; z-index:50; background:none; padding:0;
     box-shadow:none; display:flex; flex-direction:column; align-items:flex-end; gap:10px;
   }
+  .sticky-wa{transition:opacity .25s ease}
   .sticky-wa a{
     background:#25d366; color:#0b2b16; text-decoration:none; font-weight:700; font-size:14px;
     padding:12px 18px; border-radius:999px; box-shadow:0 12px 26px rgba(16,23,36,.24);
@@ -222,7 +223,8 @@
   }
   @media (max-width:520px){
     .sticky-wa a span.txt{display:none}
-    .sticky-wa a{padding:14px}
+    .sticky-wa{transition:opacity .25s ease}
+  .sticky-wa a{padding:14px}
   }
 </style>
 </head>
@@ -497,6 +499,17 @@
   var q = (location.search.match(/[?&]lang=(en|ar)/) || [])[1];
   if (q) setLang(q);
   else if (saved === 'en') setLang('en');
+
+  var card = document.getElementById('contact');
+  var sticky = document.querySelector('.sticky-wa');
+  if (card && sticky && window.IntersectionObserver) {
+    new IntersectionObserver(function(entries){
+      entries.forEach(function(e){
+        sticky.style.opacity = e.isIntersecting ? '0' : '1';
+        sticky.style.pointerEvents = e.isIntersecting ? 'none' : 'auto';
+      });
+    }, {threshold: 0.25}).observe(card);
+  }
 
   var y = new Date().getFullYear();
   [].slice.call(document.querySelectorAll('.y')).forEach(function(el){ el.textContent = y; });
