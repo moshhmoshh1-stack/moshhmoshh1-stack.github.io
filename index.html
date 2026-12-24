@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>محمد مؤشه | خدمات كتابة وتصميم ومونتاج</title>
+<meta name="description" content="محمد مؤشه - كاتب ومصمم محتوى عربي: كتابة مقالات، تصميم بوستات وبانرات سوشيال ميديا، مونتاج ريلز وتيك توك، إدخال بيانات Excel، وترجمة عربي إنجليزي.">
+<meta property="og:title" content="محمد مؤشه | خدمات كتابة وتصميم ومونتاج">
+<meta property="og:description" content="خدمات رقمية بالعربي: كتابة، تصميم سوشيال ميديا، مونتاج ريلز، إدخال بيانات، وترجمة.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ar_EG">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2318202f'/%3E%3Ctext x='32' y='44' font-size='34' font-family='serif' text-anchor='middle' fill='%23e8b64c'%3E%D9%85%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --ink:#141a24; --muted:#5b6472; --line:#e3ded6;
+    --bg:#faf8f4; --card:#ffffff; --navy:#18202f; --gold:#c8973c; --teal:#0f6f66;
+    --radius:18px; --shadow:0 10px 30px rgba(20,26,36,.07);
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0; background:var(--bg); color:var(--ink);
+    font-family:"Cairo","Segoe UI",Tahoma,Arial,sans-serif;
+    line-height:1.85; -webkit-font-smoothing:antialiased; padding-bottom:56px;
+  }
+  a{color:inherit}
+  .wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+
+  /* header */
+  header.hero{
+    background:radial-gradient(1200px 400px at 80% -10%, #24304a 0%, var(--navy) 55%, #101724 100%);
+    color:#f4f1ea; padding:26px 0 74px; position:relative; overflow:hidden;
+  }
+  header.hero::after{
+    content:""; position:absolute; inset:auto -80px -140px -80px; height:220px;
+    background:radial-gradient(closest-side, rgba(200,151,60,.28), transparent);
+  }
+  nav.top{display:flex; align-items:center; justify-content:space-between; gap:16px; flex-wrap:wrap}
+  .brand{display:flex; align-items:center; gap:10px; font-weight:800; letter-spacing:.2px}
+  .brand span.mark{
+    width:36px;height:36px;border-radius:10px;display:grid;place-items:center;
+    background:linear-gradient(145deg,#e8b64c,#b9822b); color:#1b2233; font-size:19px; font-weight:800;
+  }
+  nav.top ul{display:flex; gap:22px; list-style:none; margin:0; padding:0; font-size:15px; color:#cfd6e2}
+  nav.top a{text-decoration:none}
+  nav.top a:hover{color:#fff}
+
+  .hero-body{padding-top:56px; max-width:720px}
+  .eyebrow{
+    display:inline-block; font-size:13px; letter-spacing:.5px; color:#e8c982;
+    border:1px solid rgba(232,201,130,.45); border-radius:999px; padding:5px 14px; margin-bottom:18px;
+  }
+  h1{font-size:clamp(30px,5vw,46px); line-height:1.35; margin:0 0 14px; font-weight:800}
+  h1 em{font-style:normal; color:#e8b64c}
+  .lead{font-size:clamp(15px,2vw,18px); color:#c6cedb; margin:0 0 30px; max-width:600px}
+  .actions{display:flex; gap:12px; flex-wrap:wrap}
+  .btn{
+    display:inline-flex; align-items:center; gap:9px; text-decoration:none;
+    padding:13px 24px; border-radius:999px; font-weight:600; font-size:15px;
+    transition:transform .15s ease, box-shadow .15s ease;
+  }
+  .btn:hover{transform:translateY(-2px)}
+  .btn-wa{background:#25d366; color:#0b2b16; box-shadow:0 8px 22px rgba(37,211,102,.28)}
+  .btn-ghost{border:1px solid rgba(255,255,255,.28); color:#eef1f6}
+  .btn-ghost:hover{background:rgba(255,255,255,.06)}
+
+  /* sections */
+  section{padding:70px 0}
+  .sec-head{margin-bottom:34px}
+  .sec-head .kicker{color:var(--gold); font-weight:700; font-size:14px; letter-spacing:.4px}
+  .sec-head h2{font-size:clamp(23px,3.4vw,31px); margin:6px 0 8px; font-weight:800}
+  .sec-head p{color:var(--muted); margin:0; max-width:620px}
+
+  .grid{display:grid; gap:18px; grid-template-columns:repeat(auto-fit,minmax(250px,1fr))}
+  .card{
+    background:var(--card); border:1px solid var(--line); border-radius:var(--radius);
+    padding:24px; box-shadow:var(--shadow); display:flex; flex-direction:column; gap:10px;
+  }
+  .card .ico{
+    width:46px;height:46px;border-radius:13px; display:grid; place-items:center;
+    background:#f4efe4; color:#8a6412;
+  }
+  .card h3{margin:2px 0 0; font-size:18px; font-weight:700}
+  .card p{margin:0; color:var(--muted); font-size:15px}
+  .price{
+    margin-top:auto; padding-top:14px; display:flex; align-items:baseline; gap:8px;
+    border-top:1px dashed var(--line); font-size:15px; color:var(--muted);
+  }
+  .price b{font-size:24px; color:var(--ink); font-weight:800}
+
+  /* work */
+  .work{background:#f2eee6; border-top:1px solid var(--line); border-bottom:1px solid var(--line)}
+  .samples{display:grid; gap:18px; grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+  .sample{
+    background:#fff; border:1px solid var(--line); border-radius:var(--radius); overflow:hidden;
+    box-shadow:var(--shadow);
+  }
+  .sample .canvas{height:220px; position:relative; overflow:hidden; display:grid; place-items:center}
+  .sample .cap{padding:14px 16px; font-size:14px; color:var(--muted); border-top:1px solid var(--line)}
+  .sample .cap b{display:block; color:var(--ink); font-size:15px; margin-bottom:2px}
+
+  /* sample 1: social post */
+  .post{width:180px; background:#18202f; border-radius:14px; padding:16px 14px; color:#f3efe6; text-align:center; box-shadow:0 14px 26px rgba(16,23,36,.22)}
+  .post .tag{font-size:10px; letter-spacing:2px; color:#e8b64c}
+  .post .big{font-size:19px; font-weight:800; line-height:1.5; margin:8px 0 6px}
+  .post .sub{font-size:11px; color:#c3cbd8}
+  .post .dot{margin:12px auto 0; width:34px; height:3px; background:#e8b64c; border-radius:2px}
+
+  /* sample 2: banner */
+  .banner{width:210px; border-radius:10px; background:linear-gradient(120deg,#0f6f66,#123f4a); color:#f2f7f6; padding:14px 16px}
+  .banner .t{font-size:16px; font-weight:800}
+  .banner .d{font-size:11px; color:#cfe4e1; margin-top:4px}
+  .banner .pill{display:inline-block; margin-top:10px; background:#f4d17a; color:#22303a; font-size:10px; font-weight:700; padding:3px 10px; border-radius:999px}
+
+  /* sample 3: reel frame */
+  .reel{width:112px; height:196px; border-radius:16px; background:linear-gradient(160deg,#2b3550,#151c2b); position:relative; box-shadow:0 14px 26px rgba(16,23,36,.22)}
+  .reel .play{position:absolute; inset:0; display:grid; place-items:center}
+  .reel .play i{width:40px;height:40px;border-radius:50%;background:rgba(255,255,255,.92); display:grid; place-items:center}
+  .reel .play i::after{content:""; border-style:solid; border-width:8px 0 8px 13px; border-color:transparent transparent transparent #1b2233; margin-right:-3px}
+  .reel .bars{position:absolute; bottom:14px; right:12px; left:12px; display:flex; gap:4px; align-items:flex-end; height:26px}
+  .reel .bars span{flex:1; background:#e8b64c; border-radius:2px; opacity:.85}
+
+  /* sample 4: sheet */
+  .sheet{width:206px; background:#fff; border-radius:10px; border:1px solid #dcd6ca; overflow:hidden; box-shadow:0 12px 24px rgba(20,26,36,.10)}
+  .sheet .row{display:flex; border-bottom:1px solid #ece7dc}
+  .sheet .row:last-child{border-bottom:0}
+  .sheet .row.head div{background:#eef3f2; font-weight:700; font-size:9px; color:#2c4a46}
+  .sheet .row div{flex:1; font-size:9px; padding:6px 7px; color:#5b6472; border-left:1px solid #ece7dc}
+  .sheet .row div:last-child{border-left:0}
+  .sheet .bar{height:4px; background:linear-gradient(90deg,#0f6f66,#7fb3ab)}
+
+  /* about + contact */
+  .split{display:grid; gap:26px; grid-template-columns:1.15fr .85fr; align-items:start}
+  @media (max-width:760px){ .split{grid-template-columns:1fr} }
+  .list{list-style:none; padding:0; margin:0; display:grid; gap:12px}
+  .list li{display:flex; gap:10px; align-items:flex-start; color:#333c49; font-size:15.5px}
+  .list li::before{content:"◆"; color:var(--gold); font-size:11px; line-height:2.4}
+
+  .contact-card{
+    background:var(--navy); color:#eef1f6; border-radius:var(--radius); padding:28px; box-shadow:var(--shadow);
+  }
+  .contact-card h3{margin:0 0 6px; font-size:20px}
+  .contact-card p{color:#c3cbd8; margin:0 0 18px; font-size:15px}
+  .contact-card .num{
+    display:block; font-size:22px; font-weight:800; letter-spacing:1px; direction:ltr; text-align:right;
+    margin:0 0 18px; color:#fff; text-decoration:none;
+  }
+  .contact-card .btn{width:100%; justify-content:center; margin-bottom:10px}
+  .contact-card .btn-store{background:#f4d17a; color:#22303a}
+
+  footer{padding:34px 0; border-top:1px solid var(--line); color:var(--muted); font-size:14px}
+  footer .wrap{display:flex; justify-content:space-between; gap:12px; flex-wrap:wrap}
+  .sticky-wa{
+    position:fixed; inset:auto 18px 18px auto; z-index:50;
+    background:#25d366; color:#0b2b16; text-decoration:none; font-weight:700; font-size:15px;
+    padding:13px 20px; border-radius:999px; box-shadow:0 12px 26px rgba(16,23,36,.22);
+    display:inline-flex; align-items:center; gap:9px;
+  }
+  @media (max-width:520px){ .sticky-wa span.txt{display:none} .sticky-wa{padding:15px} }
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <nav class="top">
+      <div class="brand"><span class="mark">م</span> محمد مؤشه</div>
+      <ul>
+        <li><a href="#services">الخدمات</a></li>
+        <li><a href="#work">أعمالي</a></li>
+        <li><a href="#contact">تواصل</a></li>
+      </ul>
+    </nav>
+
+    <div class="hero-body">
+      <span class="eyebrow">خدمات رقمية بالعربي</span>
+      <h1>محتوى عربي مرتب، <em>من الكتابة للتصميم للمونتاج</em></h1>
+      <p class="lead">
+        أنا محمد مؤشه. أكتب مقالات عربية، أصمم بوستات وبانرات للسوشيال ميديا، أمنتج ريلز وتيك توك،
+        أدخل بيانات على Excel، وأترجم بين العربي والإنجليزي. تشتغل معايا مباشرة من غير وسيط.
+      </p>
+      <div class="actions">
+        <a class="btn btn-wa" href="https://wa.me/201019198101" target="_blank" rel="noopener">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38c1.45.79 3.08 1.21 4.79 1.21 5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2zm0 18.15c-1.5 0-2.97-.4-4.25-1.16l-.3-.18-3.12.82.83-3.04-.2-.31a8.19 8.19 0 0 1-1.26-4.37c0-4.54 3.7-8.24 8.25-8.24 4.54 0 8.24 3.7 8.24 8.24 0 4.55-3.7 8.24-8.19 8.24zm4.52-6.16c-.25-.12-1.47-.72-1.7-.8-.23-.09-.4-.13-.56.12-.17.25-.64.8-.79.96-.14.17-.29.19-.54.06-.25-.12-1.05-.39-2-1.23-.74-.66-1.24-1.47-1.38-1.72-.15-.25-.02-.39.11-.51.11-.11.25-.29.37-.44.13-.15.17-.25.25-.42.08-.17.04-.31-.02-.44-.06-.12-.56-1.35-.77-1.85-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.44.06-.67.31-.23.25-.87.85-.87 2.08 0 1.22.89 2.4 1.01 2.57.13.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.6.19 1.14.16 1.57.1.48-.07 1.47-.6 1.68-1.19.21-.58.21-1.08.14-1.19-.06-.11-.23-.17-.48-.29z"/></svg>
+          كلمني على واتساب
+        </a>
+        <a class="btn btn-ghost" href="https://cezma.com/store/moshh1" target="_blank" rel="noopener">متجر اللبس</a>
+      </div>
+    </div>
+  </div>
+</header>
+
+<section id="services">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="kicker">الخدمات</div>
+      <h2>أعمل إيه بالتحديد</h2>
+      <p>كل خدمة بسعرها الواضح، من غير مفاجآت. تحدد اللي محتاجه وأبدأ.</p>
+    </div>
+
+    <div class="grid">
+      <div class="card">
+        <div class="ico"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20h4L20 8l-4-4L4 16v4z"/><path d="M14 6l4 4"/></svg></div>
+        <h3>كتابة مقالات عربية</h3>
+        <p>مقالات بمحتوى أصلي، مرتبة وبلغة سليمة، على أي موضوع تحدده.</p>
+        <div class="price"><b>10</b> دولار</div>
+      </div>
+
+      <div class="card">
+        <div class="ico"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18"/><circle cx="7.5" cy="6.5" r="1"/></svg></div>
+        <h3>تصميم بوستات وبانرات سوشيال ميديا</h3>
+        <p>بوستات وبانرات وأغلفة للفيسبوك والإنستجرام، بمقاساتها الصح وهوية موحدة.</p>
+        <div class="price"><b>10</b> دولار</div>
+      </div>
+
+      <div class="card">
+        <div class="ico"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="2.5" width="12" height="19" rx="2.5"/><path d="M10.5 9.5l4 2.5-4 2.5z" fill="currentColor" stroke="none"/></svg></div>
+        <h3>مونتاج ريلز وتيك توك</h3>
+        <p>قص وترتيب المقاطع، إضافة النصوص والانتقالات، وتجهيز الفيديو للنشر.</p>
+        <div class="price"><b>10</b> دولار</div>
+      </div>
+
+      <div class="card">
+        <div class="ico"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 10h18M3 15h18M9 4v16M15 4v16"/></svg></div>
+        <h3>إدخال بيانات Excel</h3>
+        <p>تفريغ وتنظيم البيانات في جداول Excel، ترتيب الأعمدة وتنسيقها.</p>
+        <div class="price"><b>5</b> دولار</div>
+      </div>
+
+      <div class="card">
+        <div class="ico"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h8M8 5v3c0 4-2 6-4 7"/><path d="M6 9c0 2 2 4 5 5"/><path d="M13 20l4-10 4 10M14.5 17h5"/></svg></div>
+        <h3>ترجمة عربي ⇄ إنجليزي</h3>
+        <p>ترجمة نصوص ومقالات في الاتجاهين، بصياغة طبيعية مش ترجمة حرفية.</p>
+        <div class="price"><b>10</b> دولار</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="work" class="work">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="kicker">أعمالي</div>
+      <h2>نماذج من الشغل</h2>
+      <p>نماذج توضّح الأسلوب: تصميم بوست، بانر، مونتاج ريلز، وتنظيم جدول بيانات.</p>
+    </div>
+
+    <div class="samples">
+      <div class="sample">
+        <div class="canvas" style="background:linear-gradient(150deg,#f6efe2,#e9dfcc)">
+          <div class="post">
+            <div class="tag">ستايل | ملابس</div>
+            <div class="big">لوك جديد<br>جاهز للطلب</div>
+            <div class="sub">تصميم بوست للسوشيال ميديا</div>
+            <div class="dot"></div>
+          </div>
+        </div>
+        <div class="cap"><b>بوست سوشيال ميديا</b>تصميم مربّع بهوية بسيطة وواضحة</div>
+      </div>
+
+      <div class="sample">
+        <div class="canvas" style="background:linear-gradient(150deg,#e7efee,#d5e3e1)">
+          <div class="banner">
+            <div class="t">عرض الأسبوع</div>
+            <div class="d">بانر إعلاني بمقاس الغلاف</div>
+            <span class="pill">اطلب الآن</span>
+          </div>
+        </div>
+        <div class="cap"><b>بانر إعلاني</b>ألوان هادية ونص واضح من أول نظرة</div>
+      </div>
+
+      <div class="sample">
+        <div class="canvas" style="background:linear-gradient(150deg,#e9e6ef,#d9d4e4)">
+          <div class="reel">
+            <div class="play"><i></i></div>
+            <div class="bars"><span style="height:40%"></span><span style="height:70%"></span><span style="height:55%"></span><span style="height:90%"></span><span style="height:65%"></span><span style="height:80%"></span><span style="height:45%"></span></div>
+          </div>
+        </div>
+        <div class="cap"><b>ريلز وتيك توك</b>مونتاج رأسي 9:16 مع نصوص وانتقالات</div>
+      </div>
+
+      <div class="sample">
+        <div class="canvas" style="background:linear-gradient(150deg,#eef1ee,#dde4dd)">
+          <div class="sheet">
+            <div class="bar"></div>
+            <div class="row head"><div>الصنف</div><div>المقاس</div><div>الكمية</div></div>
+            <div class="row"><div>قميص</div><div>L</div><div>12</div></div>
+            <div class="row"><div>بنطلون</div><div>M</div><div>8</div></div>
+            <div class="row"><div>جاكيت</div><div>XL</div><div>5</div></div>
+            <div class="row"><div>تيشيرت</div><div>M</div><div>20</div></div>
+          </div>
+        </div>
+        <div class="cap"><b>إدخال بيانات Excel</b>تنظيم وترتيب بيانات في جدول واضح</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="about">
+  <div class="wrap">
+    <div class="split">
+      <div>
+        <div class="sec-head">
+          <div class="kicker">طريقة الشغل</div>
+          <h2>بسيطة ومباشرة</h2>
+        </div>
+        <ul class="list">
+          <li>تبعتلي تفاصيل الشغل على واتساب: الموضوع، المقاس، أو الملف اللي عندك.</li>
+          <li>أرد عليك بالسعر ومدة التسليم قبل ما نبدأ.</li>
+          <li>تستلم الشغل جاهز على واتساب أو الإيميل اللي تحدده.</li>
+          <li>السعر ثابت زي ما هو مكتوب فوق، من غير أي إضافات.</li>
+        </ul>
+      </div>
+
+      <div class="contact-card" id="contact">
+        <h3>تواصل معايا</h3>
+        <p>أسرع طريقة: رسالة واتساب. ابعت تفاصيل الشغل وأنا أرد عليك.</p>
+        <a class="num" href="tel:+201019198101">0101 919 8101</a>
+        <a class="btn btn-wa" href="https://wa.me/201019198101" target="_blank" rel="noopener">افتح واتساب</a>
+        <a class="btn btn-store" href="https://cezma.com/store/moshh1" target="_blank" rel="noopener">متجر اللبس على سيزما</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div>© <span id="y">2026</span> محمد مؤشه — جميع الحقوق محفوظة.</div>
+    <div>خدمات كتابة وتصميم ومونتاج وترجمة بالعربي</div>
+  </div>
+</footer>
+
+<a class="sticky-wa" href="https://wa.me/201019198101" target="_blank" rel="noopener" aria-label="واتساب">
+  <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38c1.45.79 3.08 1.21 4.79 1.21 5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2zm0 18.15c-1.5 0-2.97-.4-4.25-1.16l-.3-.18-3.12.82.83-3.04-.2-.31a8.19 8.19 0 0 1-1.26-4.37c0-4.54 3.7-8.24 8.25-8.24 4.54 0 8.24 3.7 8.24 8.24 0 4.55-3.7 8.24-8.19 8.24zm4.52-6.16c-.25-.12-1.47-.72-1.7-.8-.23-.09-.4-.13-.56.12-.17.25-.64.8-.79.96-.14.17-.29.19-.54.06-.25-.12-1.05-.39-2-1.23-.74-.66-1.24-1.47-1.38-1.72-.15-.25-.02-.39.11-.51.11-.11.25-.29.37-.44.13-.15.17-.25.25-.42.08-.17.04-.31-.02-.44-.06-.12-.56-1.35-.77-1.85-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.44.06-.67.31-.23.25-.87.85-.87 2.08 0 1.22.89 2.4 1.01 2.57.13.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.6.19 1.14.16 1.57.1.48-.07 1.47-.6 1.68-1.19.21-.58.21-1.08.14-1.19-.06-.11-.23-.17-.48-.29z"/></svg>
+  <span class="txt">واتساب</span>
+</a>
+
+<script>document.getElementById('y').textContent = new Date().getFullYear();</script>
+</body>
+</html>
